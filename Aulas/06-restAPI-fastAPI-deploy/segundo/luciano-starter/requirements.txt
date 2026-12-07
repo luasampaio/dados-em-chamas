@@ -1,9 +1,9 @@
 annotated-types==0.6.0
 anyio==4.3.0
-certifi==2024.2.2
+certifi==2026.10.18
 click==8.1.7
 colorama==0.4.6
-dnspython==2.6.1
+dnspython==2.9.2
 email_validator==2.1.1
 fastapi==0.111.0
 fastapi-cli==0.0.3
