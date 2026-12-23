@@ -33,7 +33,7 @@ narwhals==1.11.1
 numpy==2.1.2
 packaging==24.1
 pandas==2.2.3
-pillow==10.4.0
+pillow==13.0.0
 portalocker==2.10.1
 protobuf==5.28.3
 pyarrow==18.0.0

@@ -13,7 +13,7 @@ mkdocs-material = "^9.5.11"
 mkdocstrings = {extras = ["python"], version = "^0.24.0"}
 taskipy = "^1.12.2"
 isort = "^5.13.2"
-black = "^24.2.0"
+black = ">=24.2,<27.0"
 pytest = "^8.0.1"
 pandas = "^2.2.1"
 tqdm = "^4.66.2"
